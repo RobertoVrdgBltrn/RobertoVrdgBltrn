@@ -6,5 +6,3 @@ Soy Roberto Verdugo Beltran, actualmente estudio en el ITSON la carrera de Ingen
 
 I love indie games :D
 
-### GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RobertoVrdgBltrn&theme=dark&show_icons=true&hide_border=true&count_private=true)
